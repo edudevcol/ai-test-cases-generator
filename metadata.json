@@ -1,0 +1,5 @@
+{
+  "name": "QA Genie - AI Test Case Generator",
+  "description": "Generate comprehensive test cases from User Stories or Acceptance Criteria using Gemini AI. Edit, manage, and export to Jira compatible CSV.",
+  "requestFramePermissions": []
+}
